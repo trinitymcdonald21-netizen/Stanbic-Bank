@@ -1,2 +1,2 @@
-# Stanbic-Bank
-bank anywhere
+# Stanbic-Project
+Stanbic Challenge

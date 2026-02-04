@@ -1,0 +1,49 @@
+# Python 3.11/3.12 Compatible Requirements
+# Stanbic Bank WebAuthn Biometric Authentication System
+
+# ===== Core Web Framework =====
+flask==3.0.3
+flask-login==0.6.3
+flask-mail==0.10.0
+flask-cors==5.0.0
+flask-migrate==4.0.5
+flask-wtf==1.2.1
+werkzeug==3.0.4
+
+# ===== Database =====
+flask-sqlalchemy==3.1.1
+sqlalchemy==2.0.35
+
+# ===== Authentication & Security =====
+webauthn==2.2.0
+pyjwt==2.9.0
+cryptography==43.0.1
+
+# ===== Two-Factor Authentication =====
+pyotp==2.9.0
+qrcode==7.4.2
+
+# ===== Image Processing (for QR codes only) =====
+pillow==10.4.0
+
+# ===== Utilities =====
+python-dotenv==1.0.1
+requests==2.32.3
+email-validator==2.1.0
+
+# ===== File Handling =====
+openpyxl==3.1.5
+pandas==2.2.3
+
+# ===== Template Engine =====
+jinja2==3.1.4
+markupsafe==2.1.5
+
+# ===== CLI =====
+click==8.1.7
+
+# ===== WSGI Server (Production) =====
+gunicorn==23.0.0
+
+google-generativeai>=0.3.0
+google-ai-generativelanguage>=0.4.0
